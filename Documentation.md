@@ -29,6 +29,10 @@ the time of the next check and the results of the latest check.
 If UDI check is successful (appointments are available; it is possible to reschedule), then 
 a notification is sent and the app icon will turn green.
 
+## Working with applications for citizenship
+
+UDI treats applications for citizenship a bit differently from visa/residence permit applications. Good news that UDI Informer supports citizenship applications. Select `Check citizenship application` in settings in order to work with these applications.
+
 ## Credits
 
 Some icons are from Yusuke Kamiyamane's Fugue icon set (Creative Commons Attribution 3.0 license)  
